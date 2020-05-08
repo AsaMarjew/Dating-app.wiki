@@ -30,6 +30,7 @@ Done but not saved ☠
 
 ### Style Guide
 
+
 # Sources
 * Dubey, P. (2018, 7 november). What is Progressive Enhancement, and why it matters. Geraadpleegd op 7 mei 2020, van https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
 * Cohn, M. (2019, 30 oktober). Job Stories Offer a Viable Alternative to User Stories. Geraadpleegd op 8 mei 2020, van https://www.mountaingoatsoftware.com/blog/job-stories-offer-a-viable-alternative-to-user-stories
