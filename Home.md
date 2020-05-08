@@ -15,9 +15,9 @@ Welcome to my Block-tech wiki!
 ### Job story
 Feature: Chat
 
-Situation: "When I meet someone online "
-Motivation: "I want to be able to get the know them, "
-Expected Outcome: "so I can make a decision if this is the right person for me. "
+Situation: "When I meet someone online "  
+Motivation: "I want to be able to get the know them, "  
+Expected Outcome: "so I can make a decision if this is the right person for me. "  
 (Cohn, 2019)
 
 ### Eloquent JavaScript - chapter 13 and 14
@@ -25,7 +25,7 @@ Expected Outcome: "so I can make a decision if this is the right person for me. 
 # Project: Tech
 ## Week 1
 ### Desk Research - Progressive Enhancement
-Done but not saved ☠
+Done but not saved ☠  
 (Cohn, 2019)
 
 ### Style Guide
