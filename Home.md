@@ -30,6 +30,7 @@ Done but not saved ☠
 
 ### Style Guide
 [Style Guide.pdf](https://github.com/AsaMarjew/Dating-app/files/4598407/Style.Guide.pdf)
+![Style Guide](https://user-images.githubusercontent.com/32294490/81401597-f483f300-912f-11ea-8f1b-6f714b19e5e8.jpg)
 
 # Sources
 * Dubey, P. (2018, 7 november). What is Progressive Enhancement, and why it matters. Geraadpleegd op 7 mei 2020, van https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
