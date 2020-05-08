@@ -18,7 +18,7 @@ Feature: Chat
 Situation: "When I meet someone online "  
 Motivation: "I want to be able to get the know them, "  
 Expected Outcome: "so I can make a decision if this is the right person for me. "  
-(Cohn, 2019)
+(Dubey, 2018)
 
 ### Eloquent JavaScript - chapter 13 and 14
 
