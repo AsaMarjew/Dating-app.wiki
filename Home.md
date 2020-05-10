@@ -1,6 +1,49 @@
 Welcome to my Block-tech wiki!
 
 # Back-end Development
+## Week 1
+### [Introduction to Node.js](https://nodejs.dev/introduction-to-nodejs)
+Node.js is open-source, cross-platform, and runs on JavaScript. It allows handling thousands of concurrent connections with a single server without creating a thread for every request. (“Introduction to Node.js,” n.d.)
+
+### [Differences between Node.js and the Browser](https://nodejs.dev/differences-between-nodejs-and-the-browser)
+JavaScript is used both in the browser and in Node.js, but building a Node.js application is a completely different thing than building apps that run in the browser. A huge advantage for a front-end developer is that the same program language is used for front-end as well as back-end. 
+The difference:
+* In the browser your interact most of the time with the DOM of APIs (Cookies). In Node.js they don't exist, you don't have the ```document```, ```window```, and other objects.
+* Node.js provides nice APIs who aren't available in the browser.
+* In Node.js you control the environment, you know which version of Node.js you run in the application (except for open-source application that can deploy anywhere). In the browser environment you don't know which browser your visitors will use. This means that you need to use older versions op JavaScript/ ECMAScript.
+* Node.js uses the CommonJS module system, in the browser the ES Modules standard is being implemented.
+(“Differences between Node.js and the Browser,” n.d.)
+
+### [The V8 JavaScript Engine](https://nodejs.dev/the-v8-javascript-engine)
+Google Chrome is powered by the JavaScript engine V8. The engine is independent of the browser in which it's hosted.  
+Other browsers have their own JavaScript engine:
+* Firefox has SpiderMonkey
+* Safari has JavaScriptCore (also called Nitro)
+* Edge has Chakra
+* and many others exist as well.  
+V8 is written in C++ and runs on MAC, Windows, Linux, and several other systems. The implementation details of V8 you can find on [V8 official site](https://v8.dev/).  
+JavaScript is considered an interpreted language, but now JavaScript engines no langer just interpret JavaScript, they compile it.
+(“The V8 JavaScript Engine,” n.d.)
+
+### [The Fundamentals - Server Side](https://syntax.fm/show/188/the-fundamentals-server-side)
+
+
+### [The JavaScript engine visualized](https://dev.to/lydiahallie/javascript-visualized-the-javascript-engine-4cdf)
+
+
+### What is Boilerplate?
+Boilerplate is the term used to describe sections of code that can be included in many places with little or no alteration. Boilerplate code is a piece of code that can be used over and over again or we can say it, a piece of reusable code. (Ardian, 2019)
+
+### FreeCodeCamp - Managing Packages with Npm
+The Node Package Manager (npm) is a command-line tool used by developers to share and control modules (or packages) of JavaScript code written for use with Node.js.  
+When starting a new project, npm generates a package.json file. This file lists the package dependencies for your project. Since npm packages are regularly updated, the package.json file allows you to set specific version numbers for each dependency. This ensures that updates to a package don't break your project.  
+The package.json file is the center of any Node.js project or npm package. It stores information about your project, similar to how the <head> section of an HTML document describes the content of a webpage. 
+(“FreeCodeCamp.org,” n.d.)
+
+### be() - client & server
+Browser is also called client. Node.js is the language of back-end. Node.js (Danny de Vries, 2020)
+
+
 
 # Front-end Development
 ## Week 1
@@ -33,5 +76,18 @@ Done but not saved ☠
 ![Style Guide](https://user-images.githubusercontent.com/32294490/81401597-f483f300-912f-11ea-8f1b-6f714b19e5e8.jpg)
 
 # Sources
-* Dubey, P. (2018, 7 november). What is Progressive Enhancement, and why it matters. Geraadpleegd op 7 mei 2020, van https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
-* Cohn, M. (2019, 30 oktober). Job Stories Offer a Viable Alternative to User Stories. Geraadpleegd op 8 mei 2020, van https://www.mountaingoatsoftware.com/blog/job-stories-offer-a-viable-alternative-to-user-stories
+* Ardian, R. (2019, September 11). The Best Node.js Boilerplate to Speed Up Your Project Development. Retrieved May 10, 2020, from https://medium.com/better-programming/best-node-js-boilerplate-to-speed-up-your-project-development-a9eca7b07f90
+
+* Cohn, M. (2019, October 30). Job Stories Offer a Viable Alternative to User Stories. Retrieved May 8, 2020, from https://www.mountaingoatsoftware.com/blog/job-stories-offer-a-viable-alternative-to-user-stories
+
+* Danny de Vries. (2020, January 16). be() - client & server. Retrieved May 10, 2020, from https://www.youtube.com/watch?v=HAE-iYJ8_14
+
+* Differences between Node.js and the Browser. (n.d.). Retrieved May 10, 2020, from https://nodejs.dev/differences-between-nodejs-and-the-browser
+
+* Dubey, P. (2018, November 7). What is Progressive Enhancement, and why it matters. Retrieved May 7, 2020, from https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+
+* freeCodeCamp.org. (n.d.). Retrieved May 10, 2020, from https://www.freecodecamp.org/learn/apis-and-microservices/managing-packages-with-npm/how-to-use-package.json-the-core-of-any-node.js-project-or-npm-package
+
+* Introduction to Node.js. (n.d.). Retrieved May 10, 2020, from https://nodejs.dev/introduction-to-nodejs
+
+* The V8 JavaScript Engine. (n.d.). Retrieved May 10, 2020, from https://nodejs.dev/the-v8-javascript-engine
