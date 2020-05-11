@@ -49,6 +49,8 @@ Setup for a package.json file:
 Package installation:
 ```npm install <pkg>``` 
 
+
+
 # Front-end Development
 ## Week 1
 ### Desk Research Progressive Enhancement
@@ -78,6 +80,12 @@ Done but not saved ☠
 ### Style Guide
 [Style Guide.pdf](https://github.com/AsaMarjew/Dating-app/files/4598407/Style.Guide.pdf)
 ![Style Guide](https://user-images.githubusercontent.com/32294490/81401597-f483f300-912f-11ea-8f1b-6f714b19e5e8.jpg)
+
+# Cheat Sheet Bash Commands
+```cm Desktop/``` Navigeren naar
+```cm Desktop/``` Navigeren naar
+```cm Desktop/``` Navigeren naar
+```cm Desktop/``` Navigeren naar
 
 # Sources
 * Ardian, R. (2019, September 11). The Best Node.js Boilerplate to Speed Up Your Project Development. Retrieved May 10, 2020, from https://medium.com/better-programming/best-node-js-boilerplate-to-speed-up-your-project-development-a9eca7b07f90
