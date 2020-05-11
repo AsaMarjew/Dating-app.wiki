@@ -67,15 +67,29 @@ Feature: Chat
 Situation: "When I meet someone online "  
 Motivation: "I want to be able to get the know them, "  
 Expected Outcome: "so I can make a decision if this is the right person for me. "  
-(Dubey, 2018)
+(Cohn, 2019)
+
+Feedback Janno: "I want to be able to select one of my matches and start a private conversation with this person" 
+https://socket.io/get-started/chat/
+"jouw frontend feature zou dan bestaan uit een lijst met gebruikers die jou geliked hebben waarvan jij hen ook. Je kan dan op een gebruiker klikken waarna je een private chat window te zien krijgt en kan chatten met elkaar"
+
 
 ### Eloquent JavaScript - chapter 13 and 14
 
 # Project: Tech
 ## Week 1
 ### Desk Research - Progressive Enhancement
-Done but not saved ☠  
-(Cohn, 2019)
+Progressive enhancement (PE) is a strategy for designing on the web that emphasizes core web page content first. This will allow everyone even if the CSS or JavaScript are not working too see the content, this will not break the webpage.
+The PE strategy consists of the following core principles:
+* Basic content should be accessible
+* Basic functionality should be accessible
+* Sparse, semantic markup contains all content
+* Enhanced layout is provided by linked CSS
+* Enhanced behavior is provided by linked JavaScript
+* End-user web browser preferences are respected
+
+Example: Web Fonts, they are beautiful to use but when a network is slow it will degrades the user experience. In any case showing content is more important that to wait for web fonts.
+(Dubey, 2018)
 
 ### Style Guide
 [Style Guide.pdf](https://github.com/AsaMarjew/Dating-app/files/4598407/Style.Guide.pdf)
