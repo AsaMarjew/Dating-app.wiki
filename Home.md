@@ -43,7 +43,11 @@ The package.json file is the center of any Node.js project or npm package. It st
 ### be() - client & server
 Browser is also called client. Node.js is the language of back-end. Node.js (Danny de Vries, 2020)
 
-
+### Package Assignment
+Setup for a package.json file:
+```npm init``` 
+Package installation:
+```npm install <pkg>``` 
 
 # Front-end Development
 ## Week 1
