@@ -95,11 +95,21 @@ Example: Web Fonts, they are beautiful to use but when a network is slow it will
 [Style Guide.pdf](https://github.com/AsaMarjew/Dating-app/files/4598407/Style.Guide.pdf)
 ![Style Guide](https://user-images.githubusercontent.com/32294490/81401597-f483f300-912f-11ea-8f1b-6f714b19e5e8.jpg)
 
-### How to create Github Pages
+### Octocat
+How to create Github Pages
 1. Go to ```Settings```
 2. Scroll down to Github Pages
 3. Turn it on on master branch
-4. Copy link in browser
+4. Copy link in a browser  
+
+Branches
+A single branch should represent a single new feature or bug fix. This reduces confusion among contributors when branches are only active for a few days before they’re merged 📖 into the master branch.
+
+Pull request
+Is the feature in your branch done? Request a Pull request to commit these changes to the master branch.
+From the "Pull requests" tab, click New pull request  
+In the "base:" drop-down menu, make sure the "master" branch is selected  
+In the "compare:" drop-down menu, select "my-slide"  
 
 # Cheat Sheet Bash Commands
 ```cm Desktop/``` Navigate to  
