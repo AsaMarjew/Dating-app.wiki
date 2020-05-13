@@ -63,7 +63,7 @@ Package installation:
 
 ### Job story
 Feature: Chat
-
+V0.1
 Situation: "When I meet someone online "  
 Motivation: "I want to be able to get the know them, "  
 Expected Outcome: "so I can make a decision if this is the right person for me. "  
@@ -73,6 +73,8 @@ Feedback Janno: "I want to be able to select one of my matches and start a priva
 https://socket.io/get-started/chat/
 "jouw frontend feature zou dan bestaan uit een lijst met gebruikers die jou geliked hebben waarvan jij hen ook. Je kan dan op een gebruiker klikken waarna je een private chat window te zien krijgt en kan chatten met elkaar"
 
+V0.2
+"When I've been matched online with someone I want to start a private conversation to get to know them, so I can make a decision if this is the right person for me. "
 
 ### Eloquent JavaScript - chapter 13 and 14
 
