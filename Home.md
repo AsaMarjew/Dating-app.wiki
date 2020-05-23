@@ -49,7 +49,9 @@ Setup for a package.json file:
 Package installation:
 ```npm install <pkg>``` 
 
-
+## Week 3
+### HTTP response status codes
+"HTTP response status codes indicate whether a specific HTTP request has been successfully completed. Responses are grouped in five classes: informational responses, successful responses, redirects, client errors, and servers errors. Status codes are defined by section 10 of RFC 2616." (MDN-medewerkers, 2019)
 
 # Front-end Development
 ## Week 1
@@ -140,5 +142,7 @@ In the "compare:" drop-down menu, select "my-slide"
 * freeCodeCamp.org. (n.d.). Retrieved May 10, 2020, from https://www.freecodecamp.org/learn/apis-and-microservices/managing-packages-with-npm/how-to-use-package.json-the-core-of-any-node.js-project-or-npm-package
 
 * Introduction to Node.js. (n.d.). Retrieved May 10, 2020, from https://nodejs.dev/introduction-to-nodejs
+
+* MDN-medewerkers. (2019, March 23). HTTP response status codes. Retrieved May 23, 2020, from https://developer.mozilla.org/nl/docs/Web/HTTP/Status
 
 * The V8 JavaScript Engine. (n.d.). Retrieved May 10, 2020, from https://nodejs.dev/the-v8-javascript-engine
