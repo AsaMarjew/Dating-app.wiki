@@ -53,6 +53,26 @@ Package installation:
 ### HTTP response status codes
 "HTTP response status codes indicate whether a specific HTTP request has been successfully completed. Responses are grouped in five classes: informational responses, successful responses, redirects, client errors, and servers errors. Status codes are defined by section 10 of RFC 2616." (MDN-medewerkers, 2019)
 
+Code 1xx are informational responses, the process is still ongoing and the code shows the current activities.  
+Code 2xx are successful responses, this shows that the process has successfully finished.  
+Code 3xx are redirection messages, "redirection is triggered by a server sending a special redirect response to a request" (MDN contributors, 2020).
+Code 4xx are client error responses, this shows that the process has failed due to client error.
+Code 5xx are server error responses, this code shows as well that the process has failed, but due to a server error. (MDN-medewerkers, 2019), (“HTTP Status Codes — httpstatuses.com,” n.d.).
+
+### Request methods
+Request methods are an indication to a desired action that needs to be performed for a given request. 
+"GET - The GET method requests a representation of the specified resource. Requests using GET should only retrieve data.  
+HEAD - The HEAD method asks for a response identical to that of a GET request, but without the response body.  
+POST - The POST method is used to submit an entity to the specified resource, often causing a change in state or side effects on the server.  
+PUT - The PUT method replaces all current representations of the target resource with the request payload.  
+DELETE - The DELETE method deletes the specified resource.  
+CONNECT - The CONNECT method establishes a tunnel to the server identified by the target resource.  
+OPTIONS - The OPTIONS method is used to describe the communication options for the target resource.  
+TRACE - The TRACE method performs a message loop-back test along the path to the target resource.  
+PATCH - The PATCH method is used to apply partial modifications to a resource." (MDN contributors, 2020a)
+
+### Widdleware
+
 # Front-end Development
 ## Week 1
 ### Desk Research Progressive Enhancement
@@ -61,7 +81,6 @@ Package installation:
 * Match based on what kind of books they like and what they read or currently reading.
 * Match based on what kind of plants they own, maybe in categories: beginner, intermediate, experienced, and plant healer. More funny and awesome names based on the plants they own, how many, and how experienced.
 * Games
-* 
 
 ### Job story
 Feature: Chat
@@ -141,7 +160,13 @@ In the "compare:" drop-down menu, select "my-slide"
 
 * freeCodeCamp.org. (n.d.). Retrieved May 10, 2020, from https://www.freecodecamp.org/learn/apis-and-microservices/managing-packages-with-npm/how-to-use-package.json-the-core-of-any-node.js-project-or-npm-package
 
+* HTTP Status Codes — httpstatuses.com. (n.d.). Retrieved May 24, 2020, from https://httpstatuses.com/
+
 * Introduction to Node.js. (n.d.). Retrieved May 10, 2020, from https://nodejs.dev/introduction-to-nodejs
+
+* MDN contributors. (2020a, February 1). HTTP request methods. Retrieved May 24, 2020, from https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods
+
+* MDN contributors. (2020, February 9). Redirections in HTTP. Retrieved May 24, 2020, from https://developer.mozilla.org/en-US/docs/Web/HTTP/Redirections
 
 * MDN-medewerkers. (2019, March 23). HTTP response status codes. Retrieved May 23, 2020, from https://developer.mozilla.org/nl/docs/Web/HTTP/Status
 
