@@ -72,6 +72,10 @@ TRACE - The TRACE method performs a message loop-back test along the path to the
 PATCH - The PATCH method is used to apply partial modifications to a resource." (MDN contributors, 2020a)
 
 ### Widdleware
+Middleware is the software between an operating system and the applications running on it. Basically, Middleware functions as a hidden translation layer, enabling communication and data management for distributed applications. It is also referred to as 'plumbing' (piping) because it connects two applications so that data and databases can be easily passed through the 'pipe'. Middleware allows requests to be executed, such as submitting forms via a web browser or having the webserver return dynamic web pages based on a user profile. (“Wat is Middleware - Definitie en voorbeelden,” n.d.)
+Middleware functions are functions that have access to the request object (req), the response object (res), and the next middleware function in the application’s request-response cycle. The next middleware function is commonly denoted by a variable named next. 
+Middleware functions can perform the following tasks: Execute any code, make changes to the request and the response objects, end the request-response cycle and call the next middleware function in the stack. If the middleware function does not end, it must call next to pass the control to the next middleware function.
+(“Using Express middleware,” n.d.)
 
 # Front-end Development
 ## Week 1
@@ -171,3 +175,5 @@ In the "compare:" drop-down menu, select "my-slide"
 * MDN-medewerkers. (2019, March 23). HTTP response status codes. Retrieved May 23, 2020, from https://developer.mozilla.org/nl/docs/Web/HTTP/Status
 
 * The V8 JavaScript Engine. (n.d.). Retrieved May 10, 2020, from https://nodejs.dev/the-v8-javascript-engine
+
+* Wat is Middleware - Definitie en voorbeelden. (n.d.). Retrieved May 25, 2020, from https://azure.microsoft.com/nl-nl/overview/what-is-middleware/
